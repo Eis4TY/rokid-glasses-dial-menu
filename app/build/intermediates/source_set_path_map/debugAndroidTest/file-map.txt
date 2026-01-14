@@ -1,6 +1,0 @@
-com.rokid.dialmenu.test.app-core-1.5.0-0 /Users/tyy/.gradle/caches/transforms-3/32147f7194ed5cce5249bbb5b3e87121/transformed/core-1.5.0/res
-com.rokid.dialmenu.test.app-annotation-experimental-1.3.0-1 /Users/tyy/.gradle/caches/transforms-3/79934b6599aa20b0cca62f98e6281e0e/transformed/annotation-experimental-1.3.0/res
-com.rokid.dialmenu.test.app-androidTest-2 /Users/tyy/Documents/Rokid/dial-menu/app/build/generated/res/resValues/androidTest/debug
-com.rokid.dialmenu.test.app-mergeDebugAndroidTestResources-3 /Users/tyy/Documents/Rokid/dial-menu/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
-com.rokid.dialmenu.test.app-mergeDebugAndroidTestResources-4 /Users/tyy/Documents/Rokid/dial-menu/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
-com.rokid.dialmenu.test.app-merged_res-5 /Users/tyy/Documents/Rokid/dial-menu/app/build/intermediates/merged_res/debugAndroidTest
