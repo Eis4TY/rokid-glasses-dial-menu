@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.rokid.dialmenu.app-mergeDebugResources-29:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "/Users/tyy/.gradle/caches/transforms-3/51be6b1df2b579e21618d1f93d7603f9/transformed/material-1.11.0/res/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "63",
+                        "endOffsets": "114"
+                    }
+                }
+            ]
+        }
+    ]
+}

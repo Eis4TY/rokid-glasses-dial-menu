@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color dial_background
+color selector_highlight
+color transparent
+color white
+drawable icon_brightness_minus
+drawable icon_brightness_plus
+drawable icon_exit
+drawable icon_mode_mouse
+drawable icon_mode_scroll
+drawable icon_setting
+drawable icon_volume_minus
+drawable icon_volume_mute
+drawable icon_volume_plus
+id dialView
+layout activity_main
+string app_name
+style Theme.DialMenu
+style Theme.DialMenu.Fullscreen
